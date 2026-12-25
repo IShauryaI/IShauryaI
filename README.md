@@ -98,11 +98,3 @@ AI-powered health platform that puts the right condition in its top 3 for 88% of
 ![](https://github-readme-stats.vercel.app/api/top-langs/?username=IShauryaI&theme=tokyonight&hide_border=false&include_all_commits=true&count_private=true&layout=compact)
 
 <br/>
-
----
-
-<p align="center">
-  <img src="https://komarev.com/ghpvc/?username=IShauryaI&color=0ea5e9&style=flat-square&label=Profile+Views" alt="Profile Views" />
-  <img alt="GitHub followers" src="https://img.shields.io/github/followers/IShauryaI?label=Followers&style=social">
-  <img src="https://img.shields.io/github/stars/IShauryaI?label=Stars" alt="Total Stars">
-</p>
