@@ -39,12 +39,10 @@
 
 [![Typing SVG](https://readme-typing-svg.demolab.com?font=IBM+Plex+Mono&weight=500&size=20&duration=6000&pause=1000&color=0ea5e9&width=435&lines=Tech+Stack%3A)](https://git.io/typing-svg)
 
-<a href="https://shauryaparshad.com">
-  <picture>
-    <source media="(max-width: 600px)" srcset="cabinet-phone.webp">
-    <img width="100%" alt="My skills as labeled drawers in a mahogany cabinet, where one drawer after another slides open" src="cabinet.svg">
-  </picture>
-</a>
+<picture>
+  <source media="(max-width: 600px)" srcset="cabinet-phone.webp">
+  <img width="100%" alt="My skills as labeled drawers in a mahogany cabinet, where one drawer after another slides open" src="cabinet.svg">
+</picture>
 
 <details>
 <summary><b>See my tools as badges</b></summary>
