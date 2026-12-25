@@ -1,105 +1,59 @@
-## Hi there 👋, I'm Shaurya <br/>
-<a target="_blank">
-  <img align="right" height="250" width="400" alt="GIF" src="https://user-images.githubusercontent.com/74038190/229223263-cf2e4b07-2615-4f87-9c38-e37600f8381a.gif">
+<div align="center">
+
+<a href="https://shauryaparshad.com">
+  <picture>
+    <source media="(prefers-reduced-motion: reduce)" srcset="assets/dragon-still.webp">
+    <img src="assets/dragon.webp" width="100%" alt="A red dragon wraps around the words Shaurya Parshad, I build AI and software, then flies past a red moon and breathes fire">
+  </picture>
 </a>
 
-- 🎓 Master's in Applied Computing @ University of Windsor
-- 💻 Full Stack Engineer • ML/AI Developer • UI/UX Designer
-- 🏆 Industrial Project Competition Winner (Pranachain Healthcare ML Platform)
-- 🥈 IBM Qiskit Hackathon Runner-Up (Quantum ML Applications)
-- 🔬 Specializing in ML Systems, Computer Vision, Quantum Computing & Web Development
-- 🚀 Built fraud detection system analyzing 11M+ records with 96% ROC-AUC
-- 🧠 Building AI-powered products: Healthcare ML, Quantum Algorithms, Full-Stack Platforms
-- 💡 Seeking Software Engineering Co-op opportunities (Winter 2026)
-- 📫 Reach me: parshad@uwindsor.ca
+<img src="assets/typing.svg" width="100%" alt="Software engineer in AI and machine learning. I test AI models at Mercor. First place, Ottawa Infotainment dashboard challenge. Runner-up, IBM Qiskit quantum hackathon.">
 
-<br/>
+<a href="https://shauryaparshad.com"><img src="assets/link-portfolio.svg" width="150" alt="Portfolio"></a>&nbsp;&nbsp;<a href="https://www.linkedin.com/in/shaurya-parshad"><img src="assets/link-linkedin.svg" width="150" alt="LinkedIn"></a>&nbsp;&nbsp;<a href="mailto:parshad@uwindsor.ca"><img src="assets/link-email.svg" width="150" alt="Email"></a>
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=IBM+Plex+Mono&weight=500&size=20&duration=6000&pause=1000&color=0ea5e9&width=435&lines=Recent+Achievements%3A)](https://git.io/typing-svg)
+</div>
 
-🏆 **Industrial Project Competition Winner** - Built Pranachain healthcare ML platform with 94.5% CKD prediction accuracy using ensemble models, SHAP explainability, and blockchain security
+## Hi, I'm Shaurya
 
-🥈 **IBM Qiskit Hackathon Runner-Up** - Developed Quantum Battleship game applying quantum mechanics principles (Elitzur-Vaidman bomb tester) using IBM Qiskit
+I'm a software engineer with a master's degree in Applied Computing from the University of Windsor. I like problems that need code, data and testing. **I'm looking for software roles for 2027.**
 
-🎤 **Computer Vision Seminar Presenter** - Presented CNN & Transformers framework to 30+ peers at University of Windsor
+- **Now:** I test AI models at Mercor. I have reviewed more than 20,000 AI answers, with a 95% quality score.
+- **Before:** I built a health web app at Pranachain, and coding tools that handled 20,000 submissions a day at Veenus Mind Media.
+- **Awards:** First place in the Ottawa Infotainment design challenge, three-time Industrial Demo Day winner, and IBM Qiskit hackathon runner-up.
 
-<br/>
+## Projects
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=IBM+Plex+Mono&weight=500&size=20&duration=6000&pause=1000&color=0ea5e9&width=435&lines=Connect+With+Me%3A)](https://git.io/typing-svg)
+Every number below was measured with the code in the repository or is written in its project files. Click a card to see how.
 
-[![Portfolio](https://img.shields.io/badge/Portfolio-0ea5e9?style=for-the-badge&logo=astro&logoColor=white)](https://shauryaparshad.com)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/shaurya-parshad)
-[![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:parshad@uwindsor.ca)
-[![GitHub](https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white)](https://github.com/IShauryaI)
+<table>
+  <tr>
+    <td width="50%"><a href="https://github.com/IShauryaI/Pranachain-Project-Demo"><img src="assets/healthbeacon.svg" width="100%" alt="HealthBeacon. The kidney model is 94.5% accurate on 400 real patients. Reads a blood report and shows the risk."></a></td>
+    <td width="50%"><a href="https://github.com/IShauryaI/microloan-fraud-detection"><img src="assets/microloan.svg" width="100%" alt="Microloan Risk Detection. 64% less manual review. Ranks 2.4 million small loans by risk."></a></td>
+  </tr>
+  <tr>
+    <td><a href="https://github.com/IShauryaI/stereo-vision-reconstruction"><img src="assets/stereo.svg" width="100%" alt="Stereo Vision and 3D. 316,000 3D points per scene. Measures depth from two photos, like our eyes."></a></td>
+    <td><a href="https://github.com/IShauryaI/Distributed-File-System"><img src="assets/files.svg" width="100%" alt="Distributed File System. 500 clients at once, no files lost. A crashed server is back in 0.2 seconds."></a></td>
+  </tr>
+  <tr>
+    <td><a href="https://github.com/IShauryaI/wellbeingaifinalversion"><img src="assets/wellbeing.svg" width="100%" alt="Wellbeing Platform. Right in the top 3 for 88% of reviews. Tested on 20,700 reviews it had never seen."></a></td>
+    <td><a href="https://github.com/IShauryaI/quantum-battleship-ibm"><img src="assets/quantum.svg" width="100%" alt="Quantum Battleship. Finds 81% of ships without touching them. Runs on simulated quantum circuits."></a></td>
+  </tr>
+  <tr>
+    <td><a href="https://github.com/IShauryaI/Ottawa-Infotainment-Project"><img src="assets/dashboard.svg" width="100%" alt="Sports Car Dashboard. First place, Ottawa Infotainment. Drivers read it in 0.34 seconds."></a></td>
+    <td><a href="https://github.com/IShauryaI/Event-Organiser"><img src="assets/greenevents.svg" width="100%" alt="GreenEvents. Two people can never take the last spot. Volunteer events with a fair waitlist."></a></td>
+  </tr>
+</table>
 
-<br/>
+HealthBeacon, Quantum Battleship, the dashboard and GreenEvents were team projects. Each page lists who did what or names the team.
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=IBM+Plex+Mono&weight=500&size=20&duration=6000&pause=1000&color=0ea5e9&width=435&lines=Tech+Stack%3A)](https://git.io/typing-svg)
+More: [Gadget Gaze](https://github.com/IShauryaI/gadget-gaze), [Grocery Delivery](https://github.com/IShauryaI/grocery_delivery), [Phone Store Search](https://github.com/IShauryaI/PhoneApp-ACC), [CNN and Transformer seminar](https://github.com/IShauryaI/cnn-object-recognition-seminar) and [AI video automation](https://github.com/IShauryaI/Sora-2-Automation-doorbell-cams-showcase)
 
-**Languages & Core:**
+## Tools I use
 
-![Python](https://img.shields.io/badge/python-3670A0?style=plastic&logo=python&logoColor=ffdd54) ![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=plastic&logo=openjdk&logoColor=white) ![TypeScript](https://img.shields.io/badge/typescript-%23007ACC.svg?style=plastic&logo=typescript&logoColor=white) ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=plastic&logo=javascript&logoColor=%23F7DF1E) ![C++](https://img.shields.io/badge/c++-%2300599C.svg?style=plastic&logo=c%2B%2B&logoColor=white) ![C](https://img.shields.io/badge/c-%2300599C.svg?style=plastic&logo=c&logoColor=white) ![SQL](https://img.shields.io/badge/sql-%2307405e.svg?style=plastic&logo=postgresql&logoColor=white)
+<img src="assets/tools.svg" width="100%" alt="Python, TypeScript, C++, Java, SQL, React, Next.js, Django, FastAPI, PostgreSQL, Kafka, Redis, scikit-learn, XGBoost, OpenCV, PyTorch, LangChain, RAG, Qiskit, Docker, Kubernetes, AWS, Airflow, GitHub Actions">
 
-**Frontend:**
+<div align="center">
 
-![React](https://img.shields.io/badge/react-%2320232a.svg?style=plastic&logo=react&logoColor=%2361DAFB) ![Next JS](https://img.shields.io/badge/Next-black?style=plastic&logo=next.js&logoColor=white) ![TailwindCSS](https://img.shields.io/badge/tailwindcss-%2338B2AC.svg?style=plastic&logo=tailwind-css&logoColor=white) ![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=plastic&logo=html5&logoColor=white) ![CSS3](https://img.shields.io/badge/css3-%231572B6.svg?style=plastic&logo=css3&logoColor=white) ![Astro](https://img.shields.io/badge/astro-%232C2052.svg?style=plastic&logo=astro&logoColor=white)
+**Have a role or a project in mind?** [Send me an email](mailto:parshad@uwindsor.ca) or [see the full portfolio](https://shauryaparshad.com).
 
-**Backend:**
-
-![Django](https://img.shields.io/badge/django-%23092E20.svg?style=plastic&logo=django&logoColor=white) ![FastAPI](https://img.shields.io/badge/FastAPI-005571?style=plastic&logo=fastapi) ![Spring Boot](https://img.shields.io/badge/spring%20boot-%236DB33F.svg?style=plastic&logo=spring&logoColor=white) ![NodeJS](https://img.shields.io/badge/node.js-6DA55F?style=plastic&logo=node.js&logoColor=white) ![Flask](https://img.shields.io/badge/flask-%23000.svg?style=plastic&logo=flask&logoColor=white)
-
-**ML/AI & Data:**
-
-![PyTorch](https://img.shields.io/badge/PyTorch-%23EE4C2C.svg?style=plastic&logo=PyTorch&logoColor=white) ![TensorFlow](https://img.shields.io/badge/TensorFlow-%23FF6F00.svg?style=plastic&logo=TensorFlow&logoColor=white) ![scikit-learn](https://img.shields.io/badge/scikit--learn-%23F7931E.svg?style=plastic&logo=scikit-learn&logoColor=white) ![OpenCV](https://img.shields.io/badge/opencv-%23white.svg?style=plastic&logo=opencv&logoColor=white) ![Pandas](https://img.shields.io/badge/pandas-%23150458.svg?style=plastic&logo=pandas&logoColor=white) ![NumPy](https://img.shields.io/badge/numpy-%23013243.svg?style=plastic&logo=numpy&logoColor=white) ![Qiskit](https://img.shields.io/badge/Qiskit-%236929C4.svg?style=plastic&logo=Qiskit&logoColor=white)
-
-**Databases:**
-
-![PostgreSQL](https://img.shields.io/badge/postgres-%23316192.svg?style=plastic&logo=postgresql&logoColor=white) ![MySQL](https://img.shields.io/badge/mysql-%2300f.svg?style=plastic&logo=mysql&logoColor=white) ![MongoDB](https://img.shields.io/badge/MongoDB-%234ea94b.svg?style=plastic&logo=mongodb&logoColor=white) ![Redis](https://img.shields.io/badge/redis-%23DD0031.svg?style=plastic&logo=redis&logoColor=white)
-
-**DevOps & Cloud:**
-
-![Docker](https://img.shields.io/badge/docker-%230db7ed.svg?style=plastic&logo=docker&logoColor=white) ![Kubernetes](https://img.shields.io/badge/kubernetes-%23326ce5.svg?style=plastic&logo=kubernetes&logoColor=white) ![AWS](https://img.shields.io/badge/AWS-%23FF9900.svg?style=plastic&logo=amazon-aws&logoColor=white) ![Azure](https://img.shields.io/badge/azure-%230072C6.svg?style=plastic&logo=microsoftazure&logoColor=white) ![Vercel](https://img.shields.io/badge/vercel-%23000000.svg?style=plastic&logo=vercel&logoColor=white) ![Git](https://img.shields.io/badge/git-%23F05033.svg?style=plastic&logo=git&logoColor=white) ![GitHub Actions](https://img.shields.io/badge/github%20actions-%232671E5.svg?style=plastic&logo=githubactions&logoColor=white)
-
-**Tools:**
-
-![Figma](https://img.shields.io/badge/figma-%23F24E1E.svg?style=plastic&logo=figma&logoColor=white) ![GitHub Copilot](https://img.shields.io/badge/github%20copilot-000000?style=plastic&logo=githubcopilot&logoColor=white) ![Cursor](https://img.shields.io/badge/Cursor-000000?style=plastic&logo=cursor&logoColor=white)
-
-<br/>
-
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=IBM+Plex+Mono&weight=500&size=20&duration=6000&pause=1000&color=0ea5e9&width=435&lines=Featured+Projects%3A)](https://git.io/typing-svg)
-
-### 🏥 [Pranachain](https://github.com/IShauryaI/pranachain) - Healthcare ML Platform (Competition Winner)
-Ensemble ML models for disease prediction (CKD: 94.5%, Diabetes: 92%, Heart Disease: 90%) with SHAP explainability and blockchain security
-
-### 🔍 [Microloan Fraud Detection](https://github.com/IShauryaI/microloan-fraud-detection)
-XGBoost-based system processing 11M+ PPP loans with 96% ROC-AUC and automated Apache Airflow pipelines
-
-### ⚛️ [Quantum Battleship](https://github.com/IShauryaI/quantum-battleship) - IBM Qiskit Hackathon (Runner-Up)
-Game applying quantum mechanics (Elitzur-Vaidman bomb tester) using IBM Qiskit for quantum circuit simulation
-
-### 💻 [Personal Portfolio](https://github.com/IShauryaI/shaurya-unfold)
-React + TypeScript portfolio achieving 100% Lighthouse score with modern UI/UX and automated CI/CD deployment
-
-### 🏥 [Wellbeing AI Platform](https://github.com/IShauryaI/wellbeingaifinalversion)
-AI-powered health platform with 80% medicine recommendation accuracy using Django + React + OpenAI API
-
-### 🗂️ [Distributed File System](https://github.com/IShauryaI/Distributed-File-System)
-4-node fault-tolerant system in C with 99.9% uptime using POSIX threads and IPv4 sockets
-
-<br/>
-
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=IBM+Plex+Mono&weight=500&size=20&duration=6000&pause=1000&color=0ea5e9&width=435&lines=GitHub+Stats%3A)](https://git.io/typing-svg)
-
-![](https://github-readme-stats.vercel.app/api?username=IShauryaI&theme=tokyonight&hide_border=false&include_all_commits=true&count_private=true)
-![](https://github-readme-streak-stats.herokuapp.com/?user=IShauryaI&theme=tokyonight&hide_border=false)<br/>
-![](https://github-readme-stats.vercel.app/api/top-langs/?username=IShauryaI&theme=tokyonight&hide_border=false&include_all_commits=true&count_private=true&layout=compact)
-
-<br/>
-
----
-
-<p align="center">
-  <img src="https://komarev.com/ghpvc/?username=IShauryaI&color=0ea5e9&style=flat-square&label=Profile+Views" alt="Profile Views" />
-  <img alt="GitHub followers" src="https://img.shields.io/github/followers/IShauryaI?label=Followers&style=social">
-  <img src="https://img.shields.io/github/stars/IShauryaI?label=Stars" alt="Total Stars">
-</p>
+</div>
