@@ -34,3 +34,6 @@ Click one to see the full profile page with it.
 
 <a href="8-morning-window/README.md"><img src="8-morning-window/morning-window.webp" width="100%" alt="Someone nods to music in front of a sunny window full of green leaves"></a>
 
+### [9. Green light](9-green-light/README.md)
+
+<a href="9-green-light/README.md"><img src="9-green-light/green-light.webp" width="100%" alt="Someone works in a dark room while pale green specks burst from behind a screen"></a>
