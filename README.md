@@ -4,13 +4,13 @@
 
 <br/>
 
-[![Recent Achievements](https://readme-typing-svg.demolab.com?font=IBM+Plex+Mono&weight=500&size=20&duration=6000&pause=1000&color=FF9A34&width=435&lines=Recent+Achievements%3A)](https://git.io/typing-svg)
+[![Recent Achievements](https://readme-typing-svg.demolab.com?font=IBM+Plex+Mono&weight=500&size=20&duration=2600&pause=1000&repeat=false&color=FF9A34&width=435&lines=Recent+Achievements%3A)](https://git.io/typing-svg)
 
 <picture><source media="(max-width: 600px)" srcset="images/achievements-phone.svg"><img width="100%" alt="Recent achievements. Industrial Project Competition Winner: Built Pranachain healthcare ML platform with 94.5% CKD prediction accuracy on real patients using ensemble models, SHAP explainability, and blockchain security. Ottawa Infotainment UI/UX Challenge Winner: Designed a sports car dashboard that drivers read in 0.34 seconds, with a team of six. IBM Qiskit Hackathon Runner-Up: Developed Quantum Battleship game applying quantum mechanics principles (Elitzur-Vaidman bomb tester) using IBM Qiskit. Computer Vision Seminar Presenter: Presented CNN &amp; Transformers framework to 30+ peers at University of Windsor." src="images/achievements.svg"></picture>
 
 <br/>
 
-[![Connect With Me](https://readme-typing-svg.demolab.com?font=IBM+Plex+Mono&weight=500&size=20&duration=6000&pause=1000&color=FF9A34&width=435&lines=Connect+With+Me%3A)](https://git.io/typing-svg)
+[![Connect With Me](https://readme-typing-svg.demolab.com?font=IBM+Plex+Mono&weight=500&size=20&duration=2600&pause=1000&repeat=false&color=FF9A34&width=435&lines=Connect+With+Me%3A)](https://git.io/typing-svg)
 
 <p>
   <a href="https://shauryaparshad.com"><img width="172" alt="Portfolio" src="images/button-portfolio.svg"></a>
@@ -21,7 +21,7 @@
 
 <br/>
 
-[![Tech Stack](https://readme-typing-svg.demolab.com?font=IBM+Plex+Mono&weight=500&size=20&duration=6000&pause=1000&color=FF9A34&width=435&lines=Tech+Stack%3A)](https://git.io/typing-svg)
+[![Tech Stack](https://readme-typing-svg.demolab.com?font=IBM+Plex+Mono&weight=500&size=20&duration=2600&pause=1000&repeat=false&color=FF9A34&width=435&lines=Tech+Stack%3A)](https://git.io/typing-svg)
 
 <picture>
   <source media="(max-width: 600px)" srcset="images/star-atlas-phone.svg">
@@ -30,7 +30,7 @@
 
 <br/>
 
-[![Featured Projects](https://readme-typing-svg.demolab.com?font=IBM+Plex+Mono&weight=500&size=20&duration=6000&pause=1000&color=FF9A34&width=435&lines=Featured+Projects%3A)](https://git.io/typing-svg)
+[![Featured Projects](https://readme-typing-svg.demolab.com?font=IBM+Plex+Mono&weight=500&size=20&duration=2600&pause=1000&repeat=false&color=FF9A34&width=435&lines=Featured+Projects%3A)](https://git.io/typing-svg)
 
 <a href="https://github.com/IShauryaI/Pranachain-Project-Demo"><picture><source media="(max-width: 600px)" srcset="images/project-1-phone.svg"><img width="100%" alt="Pranachain. Healthcare ML Platform (Competition Winner). Ensemble ML models for disease prediction (CKD: 94.5% accuracy, Diabetes: 92% accuracy, Heart Disease: finds 81% of cases) with SHAP explainability and blockchain security" src="images/project-1.svg"></picture></a>
 
@@ -46,7 +46,7 @@
 
 <br/>
 
-[![GitHub Stats](https://readme-typing-svg.demolab.com?font=IBM+Plex+Mono&weight=500&size=20&duration=6000&pause=1000&color=FF9A34&width=435&lines=GitHub+Stats%3A)](https://git.io/typing-svg)
+[![GitHub Stats](https://readme-typing-svg.demolab.com?font=IBM+Plex+Mono&weight=500&size=20&duration=2600&pause=1000&repeat=false&color=FF9A34&width=435&lines=GitHub+Stats%3A)](https://git.io/typing-svg)
 
 ![My GitHub stats](https://github-readme-stats.vercel.app/api?username=IShauryaI&count_private=true&hide_rank=true&title_color=FF9A34&icon_color=FF6A24&text_color=C9D8F5&border_color=7A2A14&bg_color=35,05060b,0c1224,163873)
 ![My GitHub streak](https://streak-stats.demolab.com/?user=IShauryaI&background=35,05060b,0c1224,163873&ring=FF6A24&fire=FFD84A&currStreakNum=FFD84A&currStreakLabel=FF9A34&sideNums=FF9A34&sideLabels=C9D8F5&dates=8FB2F0&border=7A2A14&stroke=7A2A14)<br/>
