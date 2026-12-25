@@ -3,6 +3,12 @@
   <img align="right" height="250" width="400" alt="GIF" src="https://user-images.githubusercontent.com/74038190/229223263-cf2e4b07-2615-4f87-9c38-e37600f8381a.gif">
 </a>
 
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="dark_mode.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="light_mode.svg" />
+  <img alt="IShauryaI's GitHub profile" src="dark_mode.svg" />
+</picture>
+
 - 🎓 Master's in Applied Computing @ University of Windsor (graduated June 2026)
 - 🤖 Generalist AI Expert @ Mercor, 20,000+ LLM outputs evaluated
 - 💻 Full Stack Engineer • ML/AI Developer • UI/UX Designer
