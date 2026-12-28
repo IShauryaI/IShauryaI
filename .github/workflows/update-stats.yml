@@ -1,0 +1,32 @@
+name: Update stats cards
+
+# Counts public GitHub numbers once a day and redraws the two stats cards on the profile when something changed.
+on:
+  schedule:
+    - cron: "23 9 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency: update-stats
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+      - name: Draw the cards
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: python3 .github/stats_cards.py images/sheet
+      - name: Save them if something changed
+        run: |
+          git add images/sheet/github-numbers*.svg images/sheet/github-languages*.svg
+          if git diff --cached --quiet; then echo "Nothing changed."; exit 0; fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "Update the stats cards"
+          git pull --rebase --quiet
+          git push
